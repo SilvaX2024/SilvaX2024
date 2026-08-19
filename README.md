@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6AA9FF&center=true&vCenter=true&width=620&lines=Full-Stack+Web+Developer;Laravel+%7C+AdonisJS+%7C+Node.js+%7C+React+%7C+Next.js;Backend+services%2C+bots+%26+self-hosted+infrastructure" alt="typing banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6AA9FF&center=true&vCenter=true&width=780&height=55&lines=Full-Stack+Web+Developer;Laravel+%C2%B7+AdonisJS+%C2%B7+Node.js+%C2%B7+React+%C2%B7+Next.js;Backend%2C+bots+%26+self-hosted+infrastructure" alt="Full-Stack Web Developer" />
 
 </div>
 
@@ -60,6 +60,6 @@ online. I care about clean, maintainable setups and shipping code that has been
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SilvaX2024&show_icons=true&hide_border=true&count_private=true&title_color=6AA9FF&icon_color=6AA9FF&text_color=9aa4b2&bg_color=00000000" alt="GitHub stats" height="165" />
+*Building reliable software and the infrastructure that runs it.*
 
 </div>
